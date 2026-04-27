@@ -1,0 +1,32 @@
+variable: local, global, main
+
+prosedural vs oop
+prosedural: native programing lenguage
+OOP: menggunakan class dan object (framework)
+
+why OOP?: modular, reusability, maintainability, faster, secure
+
+class: kumpulan oject yang memiliki perilaku/fungsi yang memiliki tujuan yang sama
+class: private & public
+
+object: representasi lebih konkrit dari class
+
+method: fungsi fungsi yang didefinisikan di class
+
+tata cara menggunakan OOP: 
+- fungsi dan data yang menjadi satu kesatuan disebut object
+- object-obect dalam OOP bersifat aktif
+- cara pandang: program bukan urut-urutan instruksi tapi diselesaikan oleh objek objek yang bekerjasama untuk menyelesaikan masalah
+
+how to acces private class: memanggil private class via public class
+
+tingkatan acces class:
+- public: bisa diakses dimana saja
+- private: hanya bisa diakses di dalam class itu sendiri
+- protected: hanya bisa diakses di dalam class itu sendiri dan class turunannya (subclass)
+
+
+constructor vs destructor
+
+constructor: digunakan untuk menginisiasi object
+destructor: digunakan untuk membersihkan apa yang dialokasikan oleh object
